@@ -5,7 +5,7 @@ Permite el ingreso de mediciones de agua, electricidad y gas para visualizar tot
 
 ## Características
 
-* [Archivo]() - Importar un respaldo de la información ingresada en la aplicación
+* [Archivo](https://github.com/jonathanvgms/ConsumoEnergetico/wiki/Men%C3%BA-Archivo) - Importar un respaldo de la información ingresada en la aplicación
 * [Medición]() - Agregar, editar y borrar mediciones de agua, electricidad y gas
 * [Consumo]() - Visualiza valores acumulados de consumo (agua, electricidad y gas) y su valor monetario correspondiente según periodos de tiempo
 * [Valor]() - Agregar, editar y borrar valor monetario por unidad para el agua, electricidad y gas para una fecha determinada
