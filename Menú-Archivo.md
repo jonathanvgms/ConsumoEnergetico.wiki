@@ -1,5 +1,3 @@
-# Menú Archivo
-
 ## Opciones
 
 - **Importar** - Carga el backup de datos (mediciones y precios) a la aplicación
